@@ -1,5 +1,6 @@
 Student Data ETL Using Pentaho Data Integration
-Aim
+Aim:
+
 To extract student data from a CSV file and load it into a MySQL database using Pentaho Data Integration (PDI).
 
 Tools Used
